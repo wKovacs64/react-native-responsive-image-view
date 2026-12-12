@@ -198,8 +198,8 @@ importers:
         specifier: 0.89.0
         version: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@react-native/jest-preset':
-        specifier: 0.88.2
-        version: 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)
+        specifier: 0.89.0
+        version: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(react-native@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)
       '@testing-library/react-native':
         specifier: 14.1.1
         version: 14.1.1(jest@30.5.2(@types/node@25.0.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@25.0.0)(typescript@7.0.2)))(react-native@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(test-renderer@1.3.3(@types/react@19.3.3)(react@19.3.1))
@@ -1859,14 +1859,16 @@ packages:
     resolution: {integrity: sha512-tml4a/BpcNhNfUkkRDbUi8C3WKN6yuykNFMDDWiTUrR+yuJQiLxrWVCnK/Lt7guLJkP90ZnnFSmPH9qZzhLNkg==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
 
-  '@react-native/jest-preset@0.88.2':
-    resolution: {integrity: sha512-fzZuL4WK0HR2QMha3QRymHSSloCi9cjpulq0tVIb+Cq6S6MyHdIFX0DPk0ri9ULo3iAVgtWqC+C6Z35l5e5GDw==}
+  '@react-native/jest-preset@0.89.0':
+    resolution: {integrity: sha512-1OtpdLM7gUoVnk1pPX6PG4p+pYxdk59JdJuUBcASsjVRuxNn7d6W3xqrFDwGKSqYP/bVjmnCIYuR8v+KDtbAww==}
     engines: {node: '>= 22.13.0'}
     peerDependencies:
+      '@babel/core': ^7.25.2
       react: ^19.2.3
+      react-native: 0.89.0
 
-  '@react-native/js-polyfills@0.88.2':
-    resolution: {integrity: sha512-qdmrWtqwbywTUUUkIOGNYWQm/ZAGdpMEQVCjY4oBlvPdaF8SLxKhvqTX8jpPUTcJ2C6WIhDkmLEn66J0aaeBBA==}
+  '@react-native/js-polyfills@0.89.0':
+    resolution: {integrity: sha512-fKTw+MQ6UXzLmmEmBTLA2ULZFdqq8DyQVamyJYVLEvahwqsWLG6rSyeeUn1Tf8vcmTA4fQMZqi+KRcTL6DKggA==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
 
   '@react-native/normalize-colors@0.89.0':
@@ -6297,19 +6299,21 @@ snapshots:
 
   '@react-native/gradle-plugin@0.89.0': {}
 
-  '@react-native/jest-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)':
+  '@react-native/jest-preset@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(react-native@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)':
     dependencies:
+      '@babel/core': 7.29.17(supports-color@8.1.1)
+      '@babel/runtime': 7.28.4
       '@jest/create-cache-key-function': 29.7.0
-      '@react-native/js-polyfills': 0.88.2
+      '@react-native/js-polyfills': 0.89.0
       babel-jest: 29.7.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       jest-environment-node: 29.7.0
       react: 19.3.1
+      react-native: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1)
       regenerator-runtime: 0.13.11
     transitivePeerDependencies:
-      - '@babel/core'
       - supports-color
 
-  '@react-native/js-polyfills@0.88.2': {}
+  '@react-native/js-polyfills@0.89.0': {}
 
   '@react-native/normalize-colors@0.89.0': {}
 
