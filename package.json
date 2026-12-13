@@ -62,7 +62,7 @@
   "devDependencies": {
     "@babel/core": "7.29.19",
     "@changesets/changelog-github": "2.0.1",
-    "@changesets/cli": "3.1.0",
+    "@changesets/cli": "3.2.0",
     "@react-native/babel-preset": "0.89.0",
     "@react-native/jest-preset": "0.89.0",
     "@testing-library/react-native": "14.1.1",
