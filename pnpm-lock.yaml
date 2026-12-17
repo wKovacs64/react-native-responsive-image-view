@@ -198,8 +198,8 @@ importers:
         specifier: 0.89.1
         version: 0.89.1(@babel/core@7.29.20(supports-color@8.1.1))(supports-color@8.1.1)
       '@react-native/jest-preset':
-        specifier: 0.89.0
-        version: 0.89.0(@babel/core@7.29.20(supports-color@8.1.1))(react-native@0.89.0(@babel/core@7.29.20(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)
+        specifier: 0.89.1
+        version: 0.89.1(@babel/core@7.29.20(supports-color@8.1.1))(react-native@0.89.0(@babel/core@7.29.20(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)
       '@testing-library/react-native':
         specifier: 14.1.1
         version: 14.1.1(jest@30.5.2(@types/node@25.0.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@25.0.0)(typescript@7.0.2)))(react-native@0.89.0(@babel/core@7.29.20(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(test-renderer@1.3.3(@types/react@19.3.4)(react@19.3.1))
@@ -1917,16 +1917,16 @@ packages:
     resolution: {integrity: sha512-tml4a/BpcNhNfUkkRDbUi8C3WKN6yuykNFMDDWiTUrR+yuJQiLxrWVCnK/Lt7guLJkP90ZnnFSmPH9qZzhLNkg==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
 
-  '@react-native/jest-preset@0.89.0':
-    resolution: {integrity: sha512-1OtpdLM7gUoVnk1pPX6PG4p+pYxdk59JdJuUBcASsjVRuxNn7d6W3xqrFDwGKSqYP/bVjmnCIYuR8v+KDtbAww==}
+  '@react-native/jest-preset@0.89.1':
+    resolution: {integrity: sha512-u/0ju9CidtEv/h0Q01gh8BGZ5APQOxzpYsV4muzDqg8Tt4MECEP/WPk/NWA03AaqNsJLjdkai3u2Qz5htUqIcA==}
     engines: {node: '>= 22.13.0'}
     peerDependencies:
       '@babel/core': ^7.25.2
       react: ^19.2.3
-      react-native: 0.89.0
+      react-native: 0.89.1
 
-  '@react-native/js-polyfills@0.89.0':
-    resolution: {integrity: sha512-fKTw+MQ6UXzLmmEmBTLA2ULZFdqq8DyQVamyJYVLEvahwqsWLG6rSyeeUn1Tf8vcmTA4fQMZqi+KRcTL6DKggA==}
+  '@react-native/js-polyfills@0.89.1':
+    resolution: {integrity: sha512-DVj4N9361vSykPyoXwJ84fVmvsOB3b/5G9dhkZYXbg7u9OCW9YrpOCW5ElrF5Wwfx0Tm6Xij5ajFnAq6HDUFbw==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
 
   '@react-native/normalize-colors@0.89.0':
@@ -6444,12 +6444,12 @@ snapshots:
 
   '@react-native/gradle-plugin@0.89.0': {}
 
-  '@react-native/jest-preset@0.89.0(@babel/core@7.29.20(supports-color@8.1.1))(react-native@0.89.0(@babel/core@7.29.20(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)':
+  '@react-native/jest-preset@0.89.1(@babel/core@7.29.20(supports-color@8.1.1))(react-native@0.89.0(@babel/core@7.29.20(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.20(supports-color@8.1.1)
       '@babel/runtime': 7.28.4
       '@jest/create-cache-key-function': 29.7.0
-      '@react-native/js-polyfills': 0.89.0
+      '@react-native/js-polyfills': 0.89.1
       babel-jest: 29.7.0(@babel/core@7.29.20(supports-color@8.1.1))(supports-color@8.1.1)
       jest-environment-node: 29.7.0
       react: 19.3.1
@@ -6458,7 +6458,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@react-native/js-polyfills@0.89.0': {}
+  '@react-native/js-polyfills@0.89.1': {}
 
   '@react-native/normalize-colors@0.89.0': {}
 
@@ -6877,7 +6877,7 @@ snapshots:
   babel-plugin-jest-hoist@29.6.3:
     dependencies:
       '@babel/template': 7.29.17
-      '@babel/types': 7.29.17
+      '@babel/types': 7.29.20
       '@types/babel__core': 7.20.5
       '@types/babel__traverse': 7.28.0
 
@@ -7621,7 +7621,7 @@ snapshots:
   istanbul-lib-instrument@5.2.1(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.20(supports-color@8.1.1)
-      '@babel/parser': 7.29.17
+      '@babel/parser': 7.29.20
       '@istanbuljs/schema': 0.1.3
       istanbul-lib-coverage: 3.2.2
       semver: 6.3.1
@@ -7845,7 +7845,7 @@ snapshots:
 
   jest-message-util@29.7.0:
     dependencies:
-      '@babel/code-frame': 7.29.17
+      '@babel/code-frame': 7.29.20
       '@jest/types': 29.6.3
       '@types/stack-utils': 2.0.3
       chalk: 4.1.2
