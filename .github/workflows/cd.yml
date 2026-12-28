@@ -1,10 +1,10 @@
 name: 🌐 CD
 
+# pkg.pr.new rejects a second publish of the same commit, so each commit must trigger only one run.
 on:
   push:
+    branches: [main]
   pull_request:
-  pull_request_review:
-    types: [submitted]
 
 jobs:
   publish_to_pkg_pr_new:
@@ -14,15 +14,6 @@ jobs:
       github.event_name != 'push' ||
       !contains(github.event.head_commit.message, 'chore: release')
     steps:
-      - name: Bail early if PR is from a fork and not approved
-        if: |
-          github.event_name == 'pull_request_review' &&
-          github.event.pull_request.head.repo.fork == true &&
-          github.event.review.state != 'approved'
-        run: |
-          echo "PR from fork is not approved. Skipping workflow."
-          exit 78
-
       - name: ⬇️ Checkout repo
         uses: actions/checkout@v7
 
